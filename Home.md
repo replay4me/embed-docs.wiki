@@ -1,1 +1,1 @@
-Welcome to the embed wiki!
+Como integrar a plataforma da Replay4.me.
