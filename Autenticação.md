@@ -1,4 +1,26 @@
+## Autenticação Embed
+
+Para autenticar na aplicação e capturar as credenciais necessárias para autenticar um usuário (via embed), utilize 
+
+```
+http://api.replay4.me/embed/access_token_request
+```
+
+## Informações
+
+|  |  |
+| --- | ---- |
+| Tipo de Resposta | JSON |
+| Requer autenticação | Sim |
+| Limite de requisições | Não |
+
+## Parâmetros
+
+
+
+
 ## Exemplo
+
 ```php
 define('CLIENT_ID',9999); // seu client id
 define('CLIENT_SECRET', 'seu client secret');
