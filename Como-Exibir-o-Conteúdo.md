@@ -1,5 +1,3 @@
-## Como Exibir o conteúdo
-
 Após autenticar, utilize o token gerado e o código "embed_token" da playlist para exibir o conteúdo na sua plataforma.
 
 
