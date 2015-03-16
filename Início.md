@@ -2,7 +2,7 @@
 
 ### Fluxo
 
-1. Autenticação
-2. Capturar módulos
-3. Capturar playlists
-4. Exibir conteúdo na plataforma
+1. [Autenticação](https://github.com/replay4me/embed/wiki/Autentica%C3%A7%C3%A3o)
+2. [Capturar módulos](https://github.com/replay4me/embed/wiki/Como-Listar-M%C3%B3dulos)
+3. [Capturar playlists](https://github.com/replay4me/embed/wiki/Como-Listar-Playlists)
+4. [Exibir conteúdo na plataforma](https://github.com/replay4me/embed/wiki/Como-Exibir-O-Conteudo)
